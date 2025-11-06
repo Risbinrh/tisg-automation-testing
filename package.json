@@ -1,0 +1,37 @@
+{
+  "name": "tisg_site",
+  "version": "1.0.0",
+  "description": "Automated testing suite for The Independent Singapore website",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:smoke": "npx playwright test smoke.spec.js",
+    "test:auth": "npx playwright test auth.spec.js",
+    "test:homepage": "npx playwright test homepage.spec.js",
+    "test:dashboard": "npx playwright test dashboard.spec.js",
+    "test:chromium": "npx playwright test --project=chromium",
+    "report": "npx playwright show-report",
+    "codegen": "npx playwright codegen https://theindependent.site/",
+    "install:browsers": "npx playwright install"
+  },
+  "keywords": [
+    "automation",
+    "testing",
+    "playwright",
+    "e2e",
+    "qa"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "@playwright/test": "^1.56.1",
+    "dotenv": "^17.2.3"
+  }
+}
